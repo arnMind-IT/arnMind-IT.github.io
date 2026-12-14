@@ -41,11 +41,12 @@
 <li><a href="de.html" lang="de">Deutsch</a> · <span lang="de">Wähle deine Sprache</span></li>
 <li><a href="fr.html" lang="fr">Français</a> · <span lang="fr">Choisis ta langue</span></li>
 <li><a href="ar.html" lang="ar">العربية</a> · <span lang="ar">اختر لغتك</span></li>
+<li><a href="ko.html" lang="ko">한국어</a> · <span lang="ko">언어를 선택하세요</span></li>
             </ul>
             </article>
             <script>
             (function () {
-              var ours = ["es","en","pt","de","fr","ar"];
+              var ours = ["es","en","pt","de","fr","ar","ko"];
               var wanted = (navigator.languages || [navigator.language || "en"]).map(function (l) { return l.slice(0, 2).toLowerCase(); });
               var lang = wanted.filter(function (l) { return ours.indexOf(l) >= 0; })[0] || "en";
               location.replace("" + lang + ".html");
