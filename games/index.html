@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy policy · Nueve</title>
+<title>Sudoku · arnMind · Sudoku · arnMind</title>
 <style>
   :root { --bg: #f6f7fa; --card: #ffffff; --text: #12141c; --muted: #5a6072; --accent: #2f5bd3; }
   @media (prefers-color-scheme: dark) {
@@ -32,24 +32,17 @@
 <body>
 <main>
 <article>
-<p class="brand">Nueve</p>
-<h1>Privacy policy</h1>
+<p class="brand">Sudoku · arnMind</p>
+<h1>Classic sudoku · Sudoku clásico</h1>
 <ul class="choose">
-<li><a href="en.html" lang="en">English</a> · <span lang="en">Choose your language</span></li>
-<li><a href="es.html" lang="es">Español</a> · <span lang="es">Elige tu idioma</span></li>
-<li><a href="pt.html" lang="pt">Português</a> · <span lang="pt">Escolha seu idioma</span></li>
-<li><a href="fr.html" lang="fr">Français</a> · <span lang="fr">Choisissez votre langue</span></li>
-<li><a href="de.html" lang="de">Deutsch</a> · <span lang="de">Sprache wählen</span></li>
+<li lang="en"><a href="privacy/en.html">Privacy policy</a></li>
+<li lang="es"><a href="privacy/es.html">Política de privacidad</a></li>
+<li lang="pt"><a href="privacy/pt.html">Política de privacidade</a></li>
+<li lang="fr"><a href="privacy/fr.html">Politique de confidentialité</a></li>
+<li lang="de"><a href="privacy/de.html">Datenschutzerklärung</a></li>
 </ul>
+<p class="docs">arnMind · <a href="mailto:forja.arnmind@gmail.com">forja.arnmind@gmail.com</a></p>
 </article>
-<script>
-(function () {
-  var ours = ["en","es","pt","fr","de"];
-  var wanted = (navigator.languages || [navigator.language || "en"]).map(function (l) { return l.slice(0, 2).toLowerCase(); });
-  var lang = wanted.filter(function (l) { return ours.indexOf(l) >= 0; })[0] || "en";
-  location.replace(lang + ".html");
-})();
-</script>
 </main>
 </body>
 </html>
